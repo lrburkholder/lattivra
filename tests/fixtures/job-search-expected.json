@@ -1,0 +1,54 @@
+{
+  "fixture_revision": "job-search-fixtures-1",
+  "profile": {
+    "name": "job-search",
+    "version": "0.1",
+    "commit": "1123cb0c6d959f6e261a8a899398527e0b0a33f7",
+    "blob": "a6a428cb10fe7f11135fd475a379f3f4a40ed607"
+  },
+  "okf_commit": "527e81aff55992be21507e97004286789126f88c",
+  "selected": {
+    "candidates/p1.md": [],
+    "companies/c7.md": [],
+    "roles/r4.md": [],
+    "roles/broken-link.md": [],
+    "roles/missing-section.md": [
+      "MISSING_HEADING:Compensation"
+    ],
+    "roles/authorities.md": [
+      "COMPETING_AUTHORITIES:sources",
+      "INVALID_SOURCE_ID:sources[2].id"
+    ]
+  },
+  "diagnostics": [
+    "format:INVALID_YAML:roles/malformed.md",
+    "reference:UNRESOLVED:roles/broken-link.md"
+  ],
+  "sha256": {
+    "candidates/p1.md": "c62dfa103e90d164b4bd56ee795fcfefc0f1aece7b2c507420ad9f0cefa5a2f7",
+    "companies/c7.md": "a6323c9a76713f7f0745f44ccd31e01a35433bcc7b5dd6d15629184772a01e7e",
+    "index.md": "c67edc86678e4c26424dc1f785cc0ac78e6fa6b14b99f6287f3596c70eef9735",
+    "roles/authorities.md": "c75e8704a28d326b64108cdf87581a12fb41ea95553894e1ca1c12f3d24e5d7a",
+    "roles/broken-link.md": "f505dc5bb4fe35d2c1b5a45de10e1cf26d0c14ea0608743a5fe471381591ecaf",
+    "roles/malformed.md": "e4cab0a0920eb4623d0b32400938f970a310ac9834e7e87b96b55c9d9765d170",
+    "roles/missing-section.md": "ff457b83e180be0c5bd9e8dd880db0294d5cbe7052e6c564b8ad3a92f52689f9",
+    "roles/r4.md": "ccfa93719920a9ce82dce3338bf8961e909c2fa0508582dc6c5de0af5882ff13"
+  },
+  "selection_scenarios": {
+    "none_or_engineering_only": {
+      "job_search": "not_applied"
+    },
+    "job_search_0.1": {
+      "job_search": "apply_to_Candidate_Role_Company"
+    },
+    "job_search_unsupported": {
+      "job_search": "not_applied",
+      "diagnostic": "unsupported_profile_version"
+    },
+    "okf_unsupported": {
+      "job_search": "best_effort_when_selected",
+      "diagnostic": "unsupported_okf_version",
+      "okf_v03_conformance_claimed": false
+    }
+  }
+}

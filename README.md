@@ -8,7 +8,7 @@ Lattivra is an experimental, local-first, open-source project for sharing and ex
 
 ## Current status
 
-The project specifications, decision records and plans form an OKF v0.3 bundle using the Engineering Profile. [D-012](docs/decisions/d012-independent-profiles.md) defines how to select either profile, both or neither. The Job Search specification includes [three synthetic examples](profiles/job-search/profile.md#synthetic-examples). Its offline conformance suite is tracked in [#16](https://github.com/lrburkholder/lattivra/issues/16).
+The project specifications, decision records and plans form an OKF v0.3 bundle using the Engineering Profile. [D-012](docs/decisions/d012-independent-profiles.md) defines how to select either profile, both or neither. The Job Search specification includes [three synthetic examples](profiles/job-search/profile.md#synthetic-examples); the [offline fixtures](docs/compatibility/job-search-fixtures.md) provide expected outcomes for consumer-owned validation.
 
 The M0 harness verified independent OKF bundles, bundle-scoped identities, and read-only consumption. Open Knowledge Catalog v0.1.0 lost a shared decision on lookup and retained stale search results after an edit. Indexing-engine selection remains deferred. The proposed M1 milestone exchanges a profiled Markdown artifact with Battalion. Standalone Explorer UI work remains deferred until Battalion can support building it. [M0 findings and reproduction instructions](docs/compatibility/m0-findings.md)
 
