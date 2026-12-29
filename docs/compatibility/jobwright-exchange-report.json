@@ -1,0 +1,339 @@
+{
+  "original_sha256": {
+    "candidates/synthetic-candidate-1.md": "6bba9ea3fef955af513bbb1f6f1240de3fa3d4b45566bcc86e2c60f0461e2631",
+    "companies/synthetic-company-1.md": "2dfe972e2a6bd7a5e0c36c748e7ecb2a33e9f271f3e701b3c0e5d90602f68b04",
+    "index.md": "3c3060cd21c306cc013f23798b1842cc7df3dee9928f61e39092dc8f9ba3157c",
+    "roles/synthetic-role-1.md": "e490774cfe5a2fa447e6b3b11d78da0c52d4d4b46e22876009bf9b214acd3479"
+  },
+  "generic": {
+    "diagnostics": [],
+    "concepts": {
+      "candidates/synthetic-candidate-1": {
+        "type": "Candidate",
+        "sources": [
+          {
+            "id": "authoritative-source",
+            "resource": "urn:jobwright:candidate:synthetic-candidate-1",
+            "x-lattivra-revision": "3"
+          },
+          {
+            "id": "evidence-1",
+            "resource": "urn:jobwright:candidate-proposal:1",
+            "x-lattivra-revision": "1"
+          }
+        ],
+        "extension": null,
+        "references": [
+          {
+            "field": "sources[0].resource",
+            "target": "urn:jobwright:candidate:synthetic-candidate-1",
+            "state": "external"
+          },
+          {
+            "field": "sources[1].resource",
+            "target": "urn:jobwright:candidate-proposal:1",
+            "state": "external"
+          }
+        ],
+        "profile": "not_applied"
+      },
+      "companies/synthetic-company-1": {
+        "type": "Company",
+        "sources": [
+          {
+            "id": "authoritative-source",
+            "resource": "urn:jobwright:company:synthetic-company-1",
+            "x-lattivra-revision": "1"
+          }
+        ],
+        "extension": {
+          "projection": {
+            "kind": "company",
+            "version": 1
+          }
+        },
+        "references": [
+          {
+            "field": "sources[0].resource",
+            "target": "urn:jobwright:company:synthetic-company-1",
+            "state": "external"
+          }
+        ],
+        "profile": "not_applied"
+      },
+      "roles/synthetic-role-1": {
+        "type": "Role",
+        "sources": [
+          {
+            "id": "authoritative-source",
+            "resource": "urn:jobwright:opportunity:synthetic-role-1",
+            "x-lattivra-revision": "0"
+          }
+        ],
+        "extension": {
+          "projection": {
+            "kind": "opportunity",
+            "version": 1
+          }
+        },
+        "references": [
+          {
+            "field": "body",
+            "target": "../companies/synthetic-company-1.md",
+            "state": "concept",
+            "path": "companies/synthetic-company-1.md",
+            "concept": "exchange:companies/synthetic-company-1"
+          },
+          {
+            "field": "sources[0].resource",
+            "target": "urn:jobwright:opportunity:synthetic-role-1",
+            "state": "external"
+          }
+        ],
+        "profile": "not_applied"
+      }
+    }
+  },
+  "unselected": {
+    "format": [],
+    "compatibility": [],
+    "references": [],
+    "warnings": [],
+    "okf_v03_conformance": true,
+    "profiles": {
+      "candidates/synthetic-candidate-1.md": null,
+      "companies/synthetic-company-1.md": null,
+      "roles/synthetic-role-1.md": null
+    }
+  },
+  "engineering_only": {
+    "format": [],
+    "compatibility": [],
+    "references": [],
+    "warnings": [],
+    "okf_v03_conformance": true,
+    "profiles": {
+      "candidates/synthetic-candidate-1.md": null,
+      "companies/synthetic-company-1.md": null,
+      "roles/synthetic-role-1.md": null
+    }
+  },
+  "selected": {
+    "format": [],
+    "compatibility": [],
+    "references": [],
+    "warnings": [],
+    "okf_v03_conformance": true,
+    "profiles": {
+      "candidates/synthetic-candidate-1.md": [],
+      "companies/synthetic-company-1.md": [],
+      "roles/synthetic-role-1.md": []
+    }
+  },
+  "missing_section": {
+    "sha256": {
+      "candidates/synthetic-candidate-1.md": "6bba9ea3fef955af513bbb1f6f1240de3fa3d4b45566bcc86e2c60f0461e2631",
+      "companies/synthetic-company-1.md": "2dfe972e2a6bd7a5e0c36c748e7ecb2a33e9f271f3e701b3c0e5d90602f68b04",
+      "index.md": "3c3060cd21c306cc013f23798b1842cc7df3dee9928f61e39092dc8f9ba3157c",
+      "roles/synthetic-role-1.md": "29602450882f5709f4ca5df2cc58cbe3afb88e0f4bd23b60c64ea8e57ea0d9e1"
+    },
+    "generic": {
+      "diagnostics": [],
+      "concepts": {
+        "candidates/synthetic-candidate-1": {
+          "type": "Candidate",
+          "sources": [
+            {
+              "id": "authoritative-source",
+              "resource": "urn:jobwright:candidate:synthetic-candidate-1",
+              "x-lattivra-revision": "3"
+            },
+            {
+              "id": "evidence-1",
+              "resource": "urn:jobwright:candidate-proposal:1",
+              "x-lattivra-revision": "1"
+            }
+          ],
+          "extension": null,
+          "references": [
+            {
+              "field": "sources[0].resource",
+              "target": "urn:jobwright:candidate:synthetic-candidate-1",
+              "state": "external"
+            },
+            {
+              "field": "sources[1].resource",
+              "target": "urn:jobwright:candidate-proposal:1",
+              "state": "external"
+            }
+          ],
+          "profile": "not_applied"
+        },
+        "companies/synthetic-company-1": {
+          "type": "Company",
+          "sources": [
+            {
+              "id": "authoritative-source",
+              "resource": "urn:jobwright:company:synthetic-company-1",
+              "x-lattivra-revision": "1"
+            }
+          ],
+          "extension": {
+            "projection": {
+              "kind": "company",
+              "version": 1
+            }
+          },
+          "references": [
+            {
+              "field": "sources[0].resource",
+              "target": "urn:jobwright:company:synthetic-company-1",
+              "state": "external"
+            }
+          ],
+          "profile": "not_applied"
+        },
+        "roles/synthetic-role-1": {
+          "type": "Role",
+          "sources": [
+            {
+              "id": "authoritative-source",
+              "resource": "urn:jobwright:opportunity:synthetic-role-1",
+              "x-lattivra-revision": "0"
+            }
+          ],
+          "extension": {
+            "projection": {
+              "kind": "opportunity",
+              "version": 1
+            }
+          },
+          "references": [
+            {
+              "field": "body",
+              "target": "../companies/synthetic-company-1.md",
+              "state": "concept",
+              "path": "companies/synthetic-company-1.md",
+              "concept": "exchange:companies/synthetic-company-1"
+            },
+            {
+              "field": "sources[0].resource",
+              "target": "urn:jobwright:opportunity:synthetic-role-1",
+              "state": "external"
+            }
+          ],
+          "profile": "not_applied"
+        }
+      }
+    },
+    "selected": {
+      "format": [],
+      "compatibility": [],
+      "references": [],
+      "warnings": [],
+      "okf_v03_conformance": true,
+      "profiles": {
+        "candidates/synthetic-candidate-1.md": [],
+        "companies/synthetic-company-1.md": [],
+        "roles/synthetic-role-1.md": [
+          "MISSING_HEADING:Compensation"
+        ]
+      }
+    },
+    "unchanged_by_readers": true
+  },
+  "broken_link": {
+    "sha256": {
+      "candidates/synthetic-candidate-1.md": "6bba9ea3fef955af513bbb1f6f1240de3fa3d4b45566bcc86e2c60f0461e2631",
+      "index.md": "3c3060cd21c306cc013f23798b1842cc7df3dee9928f61e39092dc8f9ba3157c",
+      "roles/synthetic-role-1.md": "e490774cfe5a2fa447e6b3b11d78da0c52d4d4b46e22876009bf9b214acd3479"
+    },
+    "generic": {
+      "diagnostics": [
+        {
+          "category": "reference",
+          "code": "UNRESOLVED",
+          "file": "roles/synthetic-role-1.md",
+          "field": "body",
+          "line": null
+        }
+      ],
+      "concepts": {
+        "candidates/synthetic-candidate-1": {
+          "type": "Candidate",
+          "sources": [
+            {
+              "id": "authoritative-source",
+              "resource": "urn:jobwright:candidate:synthetic-candidate-1",
+              "x-lattivra-revision": "3"
+            },
+            {
+              "id": "evidence-1",
+              "resource": "urn:jobwright:candidate-proposal:1",
+              "x-lattivra-revision": "1"
+            }
+          ],
+          "extension": null,
+          "references": [
+            {
+              "field": "sources[0].resource",
+              "target": "urn:jobwright:candidate:synthetic-candidate-1",
+              "state": "external"
+            },
+            {
+              "field": "sources[1].resource",
+              "target": "urn:jobwright:candidate-proposal:1",
+              "state": "external"
+            }
+          ],
+          "profile": "not_applied"
+        },
+        "roles/synthetic-role-1": {
+          "type": "Role",
+          "sources": [
+            {
+              "id": "authoritative-source",
+              "resource": "urn:jobwright:opportunity:synthetic-role-1",
+              "x-lattivra-revision": "0"
+            }
+          ],
+          "extension": {
+            "projection": {
+              "kind": "opportunity",
+              "version": 1
+            }
+          },
+          "references": [
+            {
+              "field": "body",
+              "target": "../companies/synthetic-company-1.md",
+              "state": "unresolved",
+              "path": "companies/synthetic-company-1.md"
+            },
+            {
+              "field": "sources[0].resource",
+              "target": "urn:jobwright:opportunity:synthetic-role-1",
+              "state": "external"
+            }
+          ],
+          "profile": "not_applied"
+        }
+      }
+    },
+    "selected": {
+      "format": [],
+      "compatibility": [],
+      "references": [
+        "UNRESOLVED:roles/synthetic-role-1.md"
+      ],
+      "warnings": [],
+      "okf_v03_conformance": true,
+      "profiles": {
+        "candidates/synthetic-candidate-1.md": [],
+        "roles/synthetic-role-1.md": []
+      }
+    },
+    "unchanged_by_readers": true
+  },
+  "original_unchanged": true
+}
