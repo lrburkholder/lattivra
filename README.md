@@ -22,6 +22,7 @@ Both profiles work independently of Explorer and producer applications. Battalio
 - Read the [M0 compatibility plan](docs/plans/m0-compatibility.md) for the technical approach and verification criteria.
 - Use the [pinned OKF v0.3 contract and conformance checklist](docs/compatibility/okf-v0.3-conformance.md) for fixture expectations and tool evaluation.
 - Run the [M0 fixture harness](docs/compatibility/m0-harness.md) locally and review its CI reports, coverage limits, and reproduction commands.
+- Follow the [synthetic Jobwright exchange trial](docs/compatibility/jobwright-exchange.md).
 
 ## Work tracking
 
